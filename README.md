@@ -90,4 +90,4 @@ Contributions welcome — open an issue or PR.
 
 ## License
 
-[MIT](LICENSE) © Maciej Zygmunt
+[MIT](LICENSE) © [Maciej Zygmunt](https://zygmunt.xyz)
